@@ -2,6 +2,10 @@
 
 在 Windows 上玩《无畏契约》时，让击杀、回合胜负和整局结算各有自己的配乐。瓦音盒读取前台游戏画面中的可见提示，在本机识别事件并切歌。可以只在耳机里听，也可以把配乐和麦克风混到同一条语音输入。
 
+**[下载 Windows x64 免安装版 · v3.5.0](https://github.com/lvxinze42-cmd/valomusicbox/releases/download/v3.5.0/ValoMusicBox-v3.5.0-win-x64.zip)**　[发布说明与 SHA-256 校验值](https://github.com/lvxinze42-cmd/valomusicbox/releases/tag/v3.5.0)
+
+下载约 22 MB 的 ZIP 后，右键选择「全部解压」，双击文件夹内的 `瓦音盒.exe` 即可使用。适用于 Windows 10 / 11 x64，需要 .NET Framework 4.8。无需 Python 或编译工具。程序未做代码签名。
+
 ![瓦音盒 3.5 主界面，左侧选择事件，右侧调整副歌起点和时长](docs/preview.png)
 
 ## 先听一段
